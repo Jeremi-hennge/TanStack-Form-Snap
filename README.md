@@ -4,6 +4,24 @@ A headless React component library for [TanStack Form](https://tanstack.com/form
 The primitives connect labels, descriptions, validation messages, and grouped
 controls to a TanStack field. You provide the markup and styles for your inputs.
 
+## Installation
+
+Build a package tarball from the repository with Node 24 and pnpm.
+
+```sh
+git clone https://github.com/Jeremi-hennge/TanStack-Form-Snap.git
+cd TanStack-Form-Snap
+pnpm install
+pnpm release:pack
+```
+
+Copy the generated `.tgz` into your React 18+ app, then install it alongside
+TanStack Form.
+
+```sh
+pnpm add ./tanstack-form-snap-0.1.0.tgz @tanstack/react-form@^1.33.6
+```
+
 ## Usage
 
 ```tsx
@@ -80,9 +98,6 @@ interactive element.
 
 ## Local development
 
-Use Node 24 and pnpm. Consuming apps provide `react`, `react-dom`, and
-`@tanstack/react-form`.
-
 ```sh
 pnpm install
 pnpm validate
@@ -90,9 +105,8 @@ pnpm example:dev
 ```
 
 The example app includes a simple form and a signup form with Zod validation,
-descriptions, a radio group, and reset. Package tarballs are distributed through
-private GitHub releases. See [Releasing](docs/RELEASING.md).
+descriptions, a radio group, and reset.
 
 ## License
 
-MIT. Adapted from [React Hook Form Snap](https://github.com/Jeremi-hennge/RH-Form-Snap).
+MIT. Adapted from React Hook Form Snap by Jeremi-Hennge.

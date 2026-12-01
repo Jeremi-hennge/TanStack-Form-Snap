@@ -1,8 +1,6 @@
 # Contributing
 
-Thanks for helping improve TanStack Form Snap. This repository is currently
-private, but the project is structured so it can be opened later without
-rewriting the process.
+Thanks for helping improve TanStack Form Snap.
 
 ## Development Setup
 
@@ -40,7 +38,7 @@ Use short, imperative commit messages:
 ```text
 Add field error render props
 Fix control aria-describedby wiring
-Document private release flow
+Document the release process
 ```
 
 ## API Changes

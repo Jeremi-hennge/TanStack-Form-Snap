@@ -2,14 +2,13 @@
 
 ## Supported Versions
 
-This project is currently private and supports the latest version on `main`.
-Security fixes should target `main` first.
+This project supports the latest version on `main`. Security fixes should
+target `main` first.
 
 ## Reporting a Vulnerability
 
-Do not open a public issue for a security vulnerability.
-
-Report security concerns to the repository owner directly with:
+Report security concerns privately to the repository owner. Include the
+following details.
 
 - A short description of the issue.
 - Steps to reproduce or a minimal proof of concept.
@@ -17,4 +16,4 @@ Report security concerns to the repository owner directly with:
 - Any suggested mitigation.
 
 The project owner will review the report, coordinate a fix, and publish a
-private GitHub release when needed.
+GitHub release when needed.

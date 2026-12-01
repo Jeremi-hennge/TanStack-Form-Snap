@@ -1,7 +1,7 @@
 # Releasing
 
-Releases are private and GitHub-only for now. The package is marked
-`"private": true` and is not published to npm.
+Package releases use GitHub Releases. The `"private": true` field prevents
+accidental npm publication.
 
 ## Release Checklist
 
@@ -50,5 +50,5 @@ pnpm release:push
 ```
 
 The release workflow validates the tag against `package.json`, builds the
-package and example app, creates a packed `.tgz`, and attaches it to a private
-GitHub Release.
+package and example app, creates a packed `.tgz`, and attaches it to a GitHub
+Release.

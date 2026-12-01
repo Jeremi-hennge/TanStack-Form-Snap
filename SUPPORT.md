@@ -1,7 +1,6 @@
 # Support
 
-This repository is currently private. Use GitHub issues for tracked bugs,
-feature requests, and API discussions.
+Use GitHub issues for bugs, feature requests, and API discussions.
 
 For implementation questions, include:
 
