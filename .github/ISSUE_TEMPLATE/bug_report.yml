@@ -1,0 +1,38 @@
+name: Bug Report
+description: Report a reproducible problem in TanStack Form Snap.
+title: "[Bug]: "
+labels:
+  - bug
+body:
+  - type: textarea
+    id: summary
+    attributes:
+      label: Summary
+      description: What happened?
+    validations:
+      required: true
+  - type: textarea
+    id: reproduction
+    attributes:
+      label: Reproduction
+      description: Provide a minimal code example or steps to reproduce.
+      placeholder: |
+        1. Render ...
+        2. Submit ...
+        3. See ...
+    validations:
+      required: true
+  - type: textarea
+    id: expected
+    attributes:
+      label: Expected Behavior
+    validations:
+      required: true
+  - type: input
+    id: versions
+    attributes:
+      label: Versions
+      description: TanStack Form Snap, React, React DOM, and TanStack Form versions.
+      placeholder: "tanstack-form-snap@0.1.0, react@19, @tanstack/react-form@1"
+    validations:
+      required: true
